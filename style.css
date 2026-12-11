@@ -1908,3 +1908,11 @@ body.dark .language-switcher button.active {
         font-size: 11px;
     }
 }
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+}
